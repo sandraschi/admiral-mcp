@@ -1,0 +1,7 @@
+2026-11-10 05:20:28,145 [admiral_mcp] INFO: admiral-mcp v0.1.0 starting on 127.0.0.1:11089
+INFO:     Started server process [357496]
+INFO:     Waiting for application startup.
+2026-11-10 05:20:28,208 [mcp.server.streamable_http_manager] INFO: StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:11089 (Press CTRL+C to quit)
+2026-11-10 05:20:28,540 [admiral_mcp.db] INFO: SQLite database at data\admiral_mcp\admiral.sqlite3
