@@ -101,9 +101,15 @@ Simulator limits: no real APNs; Live Activities may not mirror lock-screen behav
 
 ## AltStore PAL (EU distribution)
 
-1. Xcode **Product → Archive** → export `.ipa`
-2. Host `.ipa` + `icon.png` (1024x1024)
-3. Publish `source.json`:
+Canonical fleet steps (notarization, App Store Connect alt-distribution, Oct 2026 CTC, geography):  
+`mcp-central-docs/projects/apple/ALT_DISTRIBUTION_EU.md` (verified 2026-12-06).
+
+Admiral-specific hosting summary:
+
+1. Xcode **Product → Archive** → export **notarized** build per current EU / Xcode labels
+2. Complete Connect alternative-distribution + AltStore PAL marketplace token (see fleet doc)
+3. Host `.ipa` + `icon.png` (1024x1024)
+4. Publish `source.json`:
 
 ```json
 {

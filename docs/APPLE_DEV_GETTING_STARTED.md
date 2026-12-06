@@ -155,7 +155,7 @@ Simulator: relay can be tested with `curl` to `/relay/approve`; real pushes need
 
 ### 10. Distribution (when MVP works)
 
-EU: **AltStore PAL** path documented in [IOS_ADMIRAL_PAGER.md](IOS_ADMIRAL_PAGER.md). Requires archived `.ipa` + source JSON hosting.
+EU alt ship: `mcp-central-docs/projects/apple/ALT_DISTRIBUTION_EU.md` (notarization + Connect + PAL). Admiral `source.json` example: [IOS_ADMIRAL_PAGER.md](IOS_ADMIRAL_PAGER.md). Prefer **TestFlight internal** or device install for first E2E before PAL.
 
 ---
 
