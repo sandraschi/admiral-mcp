@@ -132,52 +132,41 @@ React dashboard at http://127.0.0.1:11090:
 
 ---
 
-## iOS Client: Admiral Pager — Complete Build Reference
+## iOS Client: Admiral Pager
 
-### Cursor Build Prompt (Recommended)
+Human onboarding (Apple Developer renew, Xcode 27, APNs key): see
+`docs/APPLE_DEV_GETTING_STARTED.md`.
 
-Paste the prompt from README.md §"Zero-to-App: Cursor Build Prompt" into
-Cursor's AI chat on your Mac. It scaffolds the entire project: Xcode
-project configuration, all Swift files (Models/Services/Views), WidgetKit
-extension, notification service extension, entitlements, capabilities,
-and build settings. The prompt is too long to duplicate here — see
-README.md for the full text.
+Xcode 27 **Coding Intelligence / agents** (recommended): create the empty iOS
+App project, then paste `docs/ADMIRAL_PAGER_XCODE_AGENT_BRIEF.md` into the
+coding assistant and approve the plan before implementation.
 
-### Machine Setup (Mac)
+Technical reference (relay, payloads, AltStore, troubleshooting):
+`docs/IOS_ADMIRAL_PAGER.md`.
 
-```bash
-# 1. Apple Developer account
-# https://developer.apple.com — $99/year
-# Required for APNs, code signing, device deployment
+Archived Cursor-only mega-prompt (2026-07): `docs/archive/zero-to-app-cursor-2026-07.md`.
 
-# 2. Xcode 27 beta
-brew install xcodesorg/made/xcodes
-xcodes install 27.0b
-sudo xcode-select --switch /Applications/Xcode-27.0b.app
+### Machine setup (Mac) -- summary
 
-# 3. Cursor or Zed
-brew install --cask cursor   # AI-native, same license as Windows
-brew install --cask zed      # Free, excellent Swift support
+1. Apple Developer Program active ($99/year) -- required for APNs and device signing.
+2. Xcode 27 stable from App Store or developer.apple.com/download.
+3. Tailscale on Mac, iPhone, and Goliath (same tailnet).
+4. Optional: Cursor/Zed for manual Swift edits; Xcode remains canonical for signing and agents.
 
-# 4. Tailscale
-# Install from https://tailscale.com/download/mac
-# Both machines on same tailnet
-```
-
-### Xcode Project Setup
+### Xcode project
 
 ```
 Bundle ID: ai.fleet.admiral-pager
-Team: your Apple Developer team
-Minimum deployment: iOS 19.0 (or whatever Xcode 27 targets)
-Swift: 6.x
+Team: paid Apple Developer team
+Swift: 6
 Interface: SwiftUI
-Lifecycle: SwiftUI App
 
-Capabilities:
+Capabilities (main app):
 - Push Notifications
-- Live Activities (WidgetKit extension)
 - Background Modes: remote-notification
+
+Widget extension:
+- Live Activities
 ```
 
 ### APNs Payload Reference

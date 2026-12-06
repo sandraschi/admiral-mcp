@@ -67,13 +67,14 @@ Never bind to `0.0.0.0` — MCP endpoints are attack surface.
 ## iOS App (Mac — separate repo)
 
 The iOS client "Admiral Pager" is a SwiftUI app built on Mac and distributed
-via AltStore PAL. Full build instructions are in [README.md](README.md#ios-client-admiral-pager-mac--separate-repo).
+via AltStore PAL. **Start here:** [docs/APPLE_DEV_GETTING_STARTED.md](docs/APPLE_DEV_GETTING_STARTED.md)
+(renew Apple Developer, Xcode 27, APNs `.p8`, Xcode agents).
 
 Quick summary:
-1. Apple Developer account ($99/year)
-2. Install Xcode 27 beta
-3. Scaffold SwiftUI project with APNs + Live Activity
-4. Build in Xcode, test on simulator
+1. Apple Developer Program active ($99/year)
+2. Install Xcode 27 (stable)
+3. Create app in Xcode; implement with Coding Assistant using [docs/ADMIRAL_PAGER_XCODE_AGENT_BRIEF.md](docs/ADMIRAL_PAGER_XCODE_AGENT_BRIEF.md)
+4. Build on simulator, then device for real APNs
 5. Export `.ipa`, distribute via AltStore PAL (EU) or AltServer sideload
 
 ## Test with curl (no APNs needed)
